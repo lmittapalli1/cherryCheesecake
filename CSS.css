@@ -1,0 +1,25 @@
+html{
+    background-color: beige;
+    color:cadetblue;
+}
+img{
+    width: 400;
+    height: 350px;
+    border: 1px solid darkred;
+    border-radius: 15px;
+    opacity: 0.7;
+}
+
+h1{
+    color: darkred;
+    font-style: italic;
+    font-weight: bold;
+}
+
+h2{
+    color: darkred;
+}
+
+#ingredients{
+    list-style-type: none;
+}
